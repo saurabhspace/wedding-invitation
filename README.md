@@ -34,7 +34,7 @@ Calendar entries reserve whole days and include the printed ceremony timetable i
 
 `RSVP_NUMBER` in `assets/app.js` is the WhatsApp recipient. Keep it consistent with visible telephone links. The form collects 0–30 guests on each day and starts at zero guests for all dates; counts include the person replying. All-zero counts require explicit confirmation before opening a decline draft. The message opens as a draft, and is sent only when the guest presses send in WhatsApp. Nothing is stored by the website.
 
-The supplied Google Maps short link remains the precise-location button. The optional embed uses a separately labeled village search and makes no request until “Show the map” is pressed. Verify the exact map pin on a phone before sharing.
+The user-supplied Google Maps destination is `https://maps.app.goo.gl/5CuLgdrWjD6mnpYo6?g_st=ac`. The generic village-area embed was removed so guests do not mistake an approximate village search for the precise location. The decorative location teaser remains, followed by the direct Google Maps button. Confirm the map pin reaches the intended home entrance on a phone before distributing.
 
 Sharing uses the device share sheet when supported, otherwise clipboard copying or a selectable-link dialog. Open Graph metadata points to the existing couple photograph for link previews. Preview generation depends on the receiving app and its cache. Share the deployed URL, not a preview URL.
 
